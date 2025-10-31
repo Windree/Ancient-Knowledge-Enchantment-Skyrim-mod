@@ -1,0 +1,1 @@
+"c:\Program Files\7-Zip\7zG.exe" a "Ancient Knowledge Enchantment.7z" "Ancient Knowledge Enchantment"
